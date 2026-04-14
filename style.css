@@ -20,7 +20,54 @@ input {
 
 button {
     padding: 10px;
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #7ec5d6;
+}
+
+.container {
+    width: 400px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+button {
+    padding: 10px;
     margin: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #615f5f;
+    color: white;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #84c0c2;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.alerta {
+    background-color: #ff8a8a;
+    color: darkred;
+    font-weight: bold;
+}margin: 5px;
     cursor: pointer;
 }
 
