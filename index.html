@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finanças Pessoais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Controle de Gastos</h1>
+
+        <input type="text" id="descricao" placeholder="Descrição da despesa">
+        <input type="number" id="valor" placeholder="Valor da despesa">
+
+        <button onclick="adicionarDespesa()">Adicionar</button>
+        <button onclick="limparLista()">Limpar Tudo</button>
+
+        <h2>Lista de Despesas</h2>
+        <ul id="listaDespesas"></ul>
+
+        <h2>Total Gasto: R$ <span id="total">0.00</span></h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
